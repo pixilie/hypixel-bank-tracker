@@ -1,5 +1,7 @@
 # Hypixel Bank Tracker
 
+> **Note:** this repository lives on [Tangled](https://tangled.org/pixilie.net/hypixel-bank-tracker), GitHub is only a mirror. If you came here from GitHub to open a pull request, it would be even better to open it on [Tangled](https://tangled.org/pixilie.net/hypixel-bank-tracker) if you can.
+
 # Configuration
 
 The following environment variable are read.
